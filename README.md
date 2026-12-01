@@ -12,10 +12,3 @@ Android-приложение (Kotlin + Jetpack Compose, minSdk 26) для пер
 
 Маски, рамки, `dynamic_icons/`, `icon_masks/`, `icon_folders/` не трогаются.
 Иконки в виде слоёв `foreground/background` склеиваются в один PNG.
-
-## Как получить APK
-- **GitHub Actions:** вкладка *Actions* → последний запуск *Build APK* → артефакт `MtzToHwt-apk`.
-- Либо создайте тег `v1.0` — APK появится в *Releases*.
-- **Локально:** открыть в Android Studio → Run, либо `gradle :app:assembleDebug`.
-
-APK подписан debug-ключом, для установки разрешите «установку из неизвестных источников».
