@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MtzToHwt</string>
+    <string name="select_mtz">Выбрать .mtz (донор)</string>
+    <string name="select_hwt">Выбрать .hwt (шаблон)</string>
+    <string name="theme_name_hint">Название итоговой темы</string>
+    <string name="recolor_intensity">Интенсивность перекраски</string>
+    <string name="build_hwt">Собрать .hwt</string>
+    <string name="save_hwt">Сохранить .hwt</string>
+    <string name="preview_title">Предпросмотр иконок</string>
+    <string name="stats_replaced">Заменено: %d</string>
+    <string name="stats_added">Добавлено: %d</string>
+    <string name="stats_recolored">Перекрашено: %d</string>
+    <string name="no_file">Файл не выбран</string>
+    <string name="processing">Обработка…</string>
+    <string name="done">Готово!</string>
+    <string name="error_prefix">Ошибка: </string>
+</resources>
